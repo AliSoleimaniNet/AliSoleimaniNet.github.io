@@ -32,7 +32,7 @@ export const profile = {
 
   hero: {
     eyebrow: 'Tech Lead & Software Architect @ Helpsy & Barnabus',
-    roles: ['Tech Lead', 'Software Architect', 'Co-founder & CTO @ OjeAmoozesh', 'Founder @ Bazyaft', 'Backend .NET & Go Engineer'],
+    roles: ['Tech Lead', 'Software Architect', 'Co-founder & CTO @ OjeAmoozesh & Gymivo', 'Founder @ KioSell', 'Backend .NET & Go Engineer'],
     tagline:
       'I lead teams and design the systems behind healthcare platforms, identity services, learning and fitness products, recycling logistics and payment kiosks: scalable, observable and built to last.',
     chips: ['.NET 10', 'Go', 'PostgreSQL', 'Kafka & RabbitMQ', 'Docker', 'AWS', 'OpenTelemetry'],
@@ -48,13 +48,13 @@ export const profile = {
     bio: [
       'I am a backend engineer who likes the hard parts: <strong>distributed systems, identity, payments and the infrastructure that keeps them honest</strong>. At <strong>Helpsy</strong> I am tech lead and architect of a mental-health clinic platform: I designed its system architecture, lead the backend and frontend teams, run the servers and delivery pipeline, and in 2026 led its move to the rebuilt platform with zero-downtime releases and full observability.',
       'At <strong>Barnabus</strong> I joined as a Go backend engineer to build the identity and access platform behind their healthcare products, and now lead the backend and development team: architecture, AWS infrastructure, DevOps and delivery across the whole product family. For both teams I built <strong>Watch</strong>, a monitoring dashboard with AI-assisted analysis that made our support much faster.',
-      'I also build my own things. I am back at <strong>OjeAmoozesh</strong>, the study-planning platform I co-founded as a teenager, now as co-founder and CTO, rebuilding it from the ground up. I founded <strong>Bazyaft</strong>, a recyclables pickup platform for households, businesses and industry, and I co-founded <strong>Gymivo</strong>, a fitness platform launching soon. Before all that I designed, built and still operate a self-service payment kiosk network that has processed thousands of transactions a day for years.',
+      'I also build my own things. I am back at <strong>OjeAmoozesh</strong>, the study-planning platform I co-founded as a teenager, now as co-founder and CTO, rebuilding it from the ground up. I am also co-founder and CTO of <strong>Gymivo</strong>, a fitness platform launching soon, and I am building <strong>KioSell</strong>, a commerce and reservation SaaS I founded. <strong>Bazyaft</strong> is a recyclables pickup platform I designed and built as my own software: I am delivering it to a collection team now, and may offer it to other teams or open-source it later. Before all that I designed, built and still operate a self-service payment kiosk network that has processed thousands of transactions a day for years.',
       'I am a graduate student in Software Engineering at the University of Isfahan, with a paper on temporal reasoning with small language models submitted and a thesis on interpretable ECG arrhythmia detection. I care a lot about clean architecture, developer tooling and documentation that engineers actually read.',
     ],
     facts: [
       { icon: 'lead', title: 'Tech Lead & Architect @ Helpsy', sub: 'Architecture, teams, servers & delivery · since 2024' },
       { icon: 'lead', title: 'Tech Lead @ Barnabus', sub: 'Backend & dev team, AWS infrastructure, DevOps · since 2026' },
-      { icon: 'code', title: 'Co-founder & CTO @ OjeAmoozesh', sub: 'Plus founder of Bazyaft, co-founder of Gymivo' },
+      { icon: 'code', title: 'Co-founder & CTO @ OjeAmoozesh', sub: 'Also co-founder & CTO @ Gymivo, founder of KioSell' },
       { icon: 'edu', title: 'M.Sc. Software Engineering', sub: 'University of Isfahan · TA, Advanced Software Engineering' },
       { icon: 'pin', title: 'Isfahan, Iran', sub: 'Open to remote collaboration' },
     ],
@@ -107,23 +107,33 @@ export const profile = {
       ],
     },
     {
-      role: 'Founder & Software Architect',
-      org: 'Bazyaft',
-      period: 'Nov 2026 — Present',
-      bullets: [
-        'Founded and designed Bazyaft, a door-to-door recyclables pickup platform for households, shops, offices and factories, licensed to collection operators.',
-        'Four apps on one .NET modular monolith: customer, driver (offline-ready), field marketer and an admin panel with a live operations map, built to keep running on Iran\'s national network during internet cutoffs.',
-      ],
-    },
-    {
-      role: 'Co-founder & Backend Lead',
+      role: 'Co-founder & CTO',
       org: 'Gymivo',
       orgUrl: 'https://gymivo.ir',
       period: 'Sep 2025 — Present',
       bullets: [
-        'Co-founded Gymivo, a fitness platform that connects athletes with coaches for workout plans, progress tracking and challenges, launching soon at gymivo.ir.',
-        'Designed and own the backend: an ASP.NET Core 10 API with Clean Architecture, EF Core on PostgreSQL, JWT auth, a media pipeline and integration tests, shipped with Docker.',
+        'Co-founded Gymivo, a fitness platform that connects athletes with coaches for workout plans, progress tracking and challenges, launching soon at gymivo.ir. I am responsible for all of its technology.',
+        'Designed the backend: an ASP.NET Core 10 API with Clean Architecture, EF Core on PostgreSQL, JWT auth, a media pipeline and integration tests, shipped with Docker.',
         'Work design-to-API with the product and frontend team, and built frontend pieces myself, such as the 3D exercise viewer and muscle maps.',
+      ],
+    },
+    {
+      role: 'Founder & Software Architect',
+      org: 'KioSell',
+      orgUrl: 'https://kiosell.ir',
+      period: 'Jun 2026 — Present',
+      bullets: [
+        'Founded KioSell, a multi-tenant commerce and reservation SaaS, now in development for launch at kiosell.ir.',
+        'Designed it as a .NET 10 modular monolith with its own auth server, tenant data isolation in PostgreSQL, event-driven messaging with outbox and inbox, Go gRPC gateways and a Next.js monorepo.',
+      ],
+    },
+    {
+      role: 'Creator & Software Architect',
+      org: 'Bazyaft',
+      period: 'Nov 2026 — Present',
+      bullets: [
+        'Designed and built Bazyaft as my own software product: a door-to-door recyclables pickup platform for households, shops, offices and factories. I am delivering it to a collection team now, and may offer it to other teams or open-source it later.',
+        'Four apps on one .NET modular monolith: customer, driver (offline-ready), field marketer and an admin panel with a live operations map, built to keep running on Iran\'s national network during internet cutoffs.',
       ],
     },
     {
@@ -240,22 +250,22 @@ export const profile = {
     },
     {
       id: 'bazyaft',
-      kicker: 'Founder & Architect',
+      kicker: 'Creator & Architect',
       status: 'in progress',
       name: 'Bazyaft',
       sub: 'Recyclables pickup platform for homes, businesses and industry',
       description:
-        'Customers book a pickup, drivers collect and weigh on site or at a weighbridge, field marketers sign up shops and factories, and operators plan routes, settle balances and issue per-load invoices. My own product, licensed to collection operators, with features switched on per edition. Built to keep working on Iran\'s national network during internet cutoffs.',
+        'Customers book a pickup, drivers collect and weigh on site or at a weighbridge, field marketers sign up shops and factories, and operators plan routes, settle balances and issue per-load invoices. My own software, being delivered to a collection team, with features switched on per edition so other teams can use it later. Built to keep working on Iran\'s national network during internet cutoffs.',
       tags: ['.NET 11', 'Modular monolith', 'PostgreSQL', 'PostGIS', 'SignalR', 'Next.js', 'PWA', 'MapLibre'],
     },
     {
       id: 'gymivo',
-      kicker: 'Co-founder',
+      kicker: 'Co-founder & CTO',
       status: 'launching',
       name: 'Gymivo',
       sub: 'Fitness platform connecting athletes and coaches',
       description:
-        'Find a coach, get a workout plan, follow the exercises with 3D animations and muscle maps, and see your progress, with challenges and coach chat along the way. I co-founded Gymivo and lead its backend: an ASP.NET Core 10 API behind a Next.js app. Launching soon at gymivo.ir.',
+        'Find a coach, get a workout plan, follow the exercises with 3D animations and muscle maps, and see your progress, with challenges and coach chat along the way. I co-founded Gymivo and am its CTO: an ASP.NET Core 10 API behind a Next.js app. Launching soon at gymivo.ir.',
       tags: ['.NET 10', 'ASP.NET Core', 'Clean Architecture', 'EF Core', 'PostgreSQL', 'JWT', 'Docker', 'Next.js'],
       link: 'https://gymivo.ir',
     },
@@ -277,8 +287,8 @@ export const profile = {
     },
     {
       id: 'kiosell',
-      kicker: 'Owner & Architect',
-      status: 'launching',
+      kicker: 'Founder & Architect',
+      status: 'in progress',
       name: 'KioSell',
       sub: 'Multi-tenant commerce & reservation SaaS',
       description:
