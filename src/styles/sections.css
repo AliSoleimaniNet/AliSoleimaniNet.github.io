@@ -33,7 +33,6 @@
 .about .avatar .n { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
 .about .avatar .r { color: var(--muted); font-size: 13px; }
 .about .avatar .aka { color: var(--accent); font-size: 12.5px; font-family: var(--font-mono); margin: 2px 0; }
-.about .avatar .aka [lang="fa"], .footer [lang="fa"] { font-family: "Vazirmatn Variable", Tahoma, sans-serif; letter-spacing: 0; }
 @media (max-width: 860px) { .about .grid { grid-template-columns: 1fr; } }
 
 /* ── Experience ───────────────────────────────────────────────────── */

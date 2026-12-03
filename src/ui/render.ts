@@ -54,7 +54,7 @@ function about(p: Profile) {
         <div>
           <div class="card avatar" data-reveal>
             <img src="/avatar.jpg" alt="${esc(p.meta.name)}" width="72" height="72" />
-            <div><div class="n">${esc(p.meta.name)}</div><div class="aka">${esc(p.meta.fullName)} · <span lang="fa" dir="rtl">${esc(p.meta.nameFa)}</span></div><div class="r">${esc(p.meta.title)}</div></div>
+            <div><div class="n">${esc(p.meta.name)}</div><div class="aka">${esc(p.meta.fullName)}</div><div class="r">${esc(p.meta.title)}</div></div>
           </div>
           <div class="facts">
             ${p.about.facts.map((f) => `
@@ -242,7 +242,7 @@ function contact(p: Profile) {
 
 function footer(p: Profile) {
   return `
-    <span>© ${new Date().getFullYear()} ${esc(p.meta.fullName)} · <span lang="fa" dir="rtl">${esc(p.meta.nameFa)}</span> · ${esc(p.meta.location)} · <a href="/fa/" hreflang="fa" lang="fa">فارسی</a></span>
+    <span>© ${new Date().getFullYear()} ${esc(p.meta.fullName)} · ${esc(p.meta.location)} · <a href="/fa/" hreflang="fa">Persian version</a></span>
     <span class="fright">
       <button type="button" class="tool gfx" id="gfx-footer"><i></i><span>Auto</span></button>
       Built with Three.js, GSAP and Vite · <a href="https://github.com/AliSoleimaniNet/AliSoleimaniNet.github.io" target="_blank" rel="noopener">source</a>
