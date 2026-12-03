@@ -20,6 +20,8 @@ export interface StackItem { label: string; icon?: string; short?: string }
 export const profile = {
   meta: {
     name: 'Ali Soleimani',
+    fullName: 'Ali Soleimani Dorcheh',
+    nameFa: 'علی سلیمانی درچه',
     handle: 'AliSoleimaniNet',
     title: 'Tech Lead & Software Architect · .NET & Go',
     url: 'https://alisoleimaninet.github.io/',
