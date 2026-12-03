@@ -46,11 +46,16 @@ ${mesh(11, 26, 1200, 630, '#22d3ee')}
 <text x="80" y="200" font-family="${MONO}" font-size="22" fill="#8b93a3">// alisoleimaninet.github.io</text>
 <text x="76" y="300" font-family="${FONT}" font-size="96" font-weight="800" letter-spacing="-3" fill="url(#nm)">Ali Soleimani</text>
 <text x="80" y="360" font-family="${FONT}" font-size="34" font-weight="600" fill="#22d3ee">Tech Lead · Software Architect · .NET &amp; Go</text>
-<text x="80" y="410" font-family="${FONT}" font-size="24" fill="#8b93a3">Leading teams and designing scalable systems.</text>
+<text x="80" y="410" font-family="${FONT}" font-size="24" fill="#8b93a3">Leading teams and designing scalable systems, from healthcare to learning.</text>
 <g font-family="${FONT}" font-size="18" font-weight="600" fill="#9be9f5">
-  <rect x="80" y="460" width="210" height="40" rx="20" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><text x="185" y="486" text-anchor="middle">Tech Lead @ Helpsy</text>
-  <rect x="304" y="460" width="120" height="40" rx="20" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><text x="364" y="486" text-anchor="middle">.NET · Go</text>
-  <rect x="438" y="460" width="150" height="40" rx="20" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><text x="513" y="486" text-anchor="middle">Isfahan, IR</text>
+${(() => {
+  // two rows of chips; width from a rough per-character estimate at 18px semibold
+  const rows = [['Tech Lead @ Helpsy & Barnabus', 'Co-founder & CTO @ OjeAmoozesh & Gymivo'], ['.NET · Go', 'Isfahan, IR']];
+  return rows.map((row, r) => { let x = 80; return row.map((t) => {
+    const w = Math.round(t.length * 10.4 + 40), y = 452 + r * 54;
+    const out = `<rect x="${x}" y="${y}" width="${w}" height="40" rx="20" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><text x="${x + w / 2}" y="${y + 26}" text-anchor="middle">${t.replace(/&/g, '&amp;')}</text>`;
+    x += w + 14; return out; }).join(''); }).join('');
+})()}
 </g>
 </svg>`;
 await sharp(Buffer.from(og)).png({ quality: 90 }).toFile(pub('og.png'));
