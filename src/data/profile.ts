@@ -31,28 +31,30 @@ export const profile = {
   },
 
   hero: {
-    eyebrow: 'Tech Lead & Software Architect @ Helpsy',
-    roles: ['Tech Lead', 'Software Architect', 'System Designer', 'Backend .NET & Go Engineer'],
+    eyebrow: 'Tech Lead & Software Architect @ Helpsy & Barnabus',
+    roles: ['Tech Lead', 'Software Architect', 'Co-founder & CTO @ OjeAmoozesh', 'Founder @ Bazyaft', 'Backend .NET & Go Engineer'],
     tagline:
-      'I lead teams and design the systems behind healthcare platforms, identity services, fitness products and payment kiosks: scalable, observable and built to last.',
-    chips: ['.NET 9 / 10', 'Go', 'PostgreSQL', 'Kafka & RabbitMQ', 'gRPC', 'Docker'],
+      'I lead teams and design the systems behind healthcare platforms, identity services, learning and fitness products, recycling logistics and payment kiosks: scalable, observable and built to last.',
+    chips: ['.NET 10', 'Go', 'PostgreSQL', 'Kafka & RabbitMQ', 'Docker', 'AWS', 'OpenTelemetry'],
   },
 
   // Labels attached to nodes of the 3D mesh: the generic building blocks I work with.
   meshLabels: [
-    'api gateway', 'identity', 'booking', 'billing', 'notifications', 'reporting',
-    'postgresql', 'redis', 'message broker', 'job scheduler', 'grpc', 'opentelemetry', 'kiosk agent', 'ci/cd',
+    'api gateway', 'identity', 'booking', 'billing', 'notifications', 'reporting', 'routing',
+    'postgresql', 'redis', 'message broker', 'job scheduler', 'grpc', 'opentelemetry', 'watch', 'kiosk agent', 'ci/cd',
   ],
 
   about: {
     bio: [
-      'I am a backend engineer who likes the hard parts: <strong>distributed systems, identity, payments and the infrastructure that keeps them honest</strong>. At <strong>Helpsy</strong> I am tech lead and architect of a mental-health clinic platform: I designed its system architecture, lead the backend and frontend teams, and run the servers and delivery pipeline behind it.',
-      'Alongside .NET I write <strong>Go</strong>. For <strong>Barnabus</strong> I designed and built the identity and access platform that signs users into their healthcare products. I am also co-founder of <strong>Gymivo</strong>, a fitness platform launching soon, where I lead the backend. Before all that I designed, built and still operate a self-service payment kiosk network that has processed thousands of transactions a day for years. It all started when I was a teenager, building websites for companies and online stores and hosting them myself.',
-      'I am also a graduate student in Software Engineering at the University of Isfahan, and I care a lot about clean architecture, developer tooling and documentation that engineers actually read.',
+      'I am a backend engineer who likes the hard parts: <strong>distributed systems, identity, payments and the infrastructure that keeps them honest</strong>. At <strong>Helpsy</strong> I am tech lead and architect of a mental-health clinic platform: I designed its system architecture, lead the backend and frontend teams, run the servers and delivery pipeline, and in 2026 led its move to the rebuilt platform with zero-downtime releases and full observability.',
+      'At <strong>Barnabus</strong> I joined as a Go backend engineer to build the identity and access platform behind their healthcare products, and now lead the backend and development team: architecture, AWS infrastructure, DevOps and delivery across the whole product family. For both teams I built <strong>Watch</strong>, a monitoring dashboard with AI-assisted analysis that made our support much faster.',
+      'I also build my own things. I am back at <strong>OjeAmoozesh</strong>, the study-planning platform I co-founded as a teenager, now as co-founder and CTO, rebuilding it from the ground up. I founded <strong>Bazyaft</strong>, a recyclables pickup platform for households, businesses and industry, and I co-founded <strong>Gymivo</strong>, a fitness platform launching soon. Before all that I designed, built and still operate a self-service payment kiosk network that has processed thousands of transactions a day for years.',
+      'I am a graduate student in Software Engineering at the University of Isfahan, with a paper on temporal reasoning with small language models submitted and a thesis on interpretable ECG arrhythmia detection. I care a lot about clean architecture, developer tooling and documentation that engineers actually read.',
     ],
     facts: [
       { icon: 'lead', title: 'Tech Lead & Architect @ Helpsy', sub: 'Architecture, teams, servers & delivery · since 2024' },
-      { icon: 'code', title: 'System design · .NET & Go', sub: 'Microservices, event-driven systems, identity' },
+      { icon: 'lead', title: 'Tech Lead @ Barnabus', sub: 'Backend & dev team, AWS infrastructure, DevOps · since 2026' },
+      { icon: 'code', title: 'Co-founder & CTO @ OjeAmoozesh', sub: 'Plus founder of Bazyaft, co-founder of Gymivo' },
       { icon: 'edu', title: 'M.Sc. Software Engineering', sub: 'University of Isfahan · TA, Advanced Software Engineering' },
       { icon: 'pin', title: 'Isfahan, Iran', sub: 'Open to remote collaboration' },
     ],
@@ -67,7 +69,7 @@ export const profile = {
     { title: 'Offline is a feature', text: 'Kiosks, mobile clients and flaky networks taught me store-and-forward, idempotency keys and reconciliation jobs.' },
   ],
 
-  // Order is curated by hand. Barnabus must never show "Present".
+  // Order is curated by hand, not sorted.
   experience: [
     {
       role: 'Tech Lead & Software Architect',
@@ -77,7 +79,40 @@ export const profile = {
       bullets: [
         'Designed the system architecture of a multi-tenant healthcare platform: .NET microservices behind a gateway, gRPC between services and message-driven integration with a transactional outbox.',
         'Lead the backend and frontend teams, set the engineering standards, code review and documentation practices, and turn product requirements into technical plans.',
-        'Run the infrastructure end to end: Linux servers, data stores, CI/CD pipelines, containerised deployments across environments, observability and the shared development server.',
+        'Run the infrastructure end to end: Linux servers, data stores, GitLab CI/CD pipelines, containerised deployments across environments and the shared development server.',
+        'Led the 2026 move to the rebuilt platform: migrated every account, clinic and booking from the previous system, and switched to build-once versioned releases that roll out with zero downtime and roll back with one command.',
+        'Built the observability: distributed tracing from the edge to every service and job, central logs, business metrics, alerting, encrypted nightly backups with restore tests, and Watch, a live dashboard with AI-assisted analysis that made support much faster.',
+      ],
+    },
+    {
+      role: 'Tech Lead · Backend, Infrastructure & DevOps',
+      org: 'Barnabus',
+      orgUrl: 'https://barnabus.ai',
+      period: 'May 2026 — Present',
+      bullets: [
+        'Joined as a Go backend engineer and now lead the backend and development team: planning, reviews, technical decisions and taking over code handed in by outside vendors.',
+        'Designed and built the Go identity and access platform every Barnabus product signs in through: single sign-on, MFA, OAuth2 / OIDC, multi-tenant roles and a one-login portal across the product family.',
+        'Own the architecture, infrastructure and DevOps across healthcare, learning and operations products: AWS EC2 hosts, dev, staging and production environments, CI/CD and security hardening.',
+        'Built Barnabus Watch, the monitoring app for the whole estate (Go and React over metrics, logs and traces) with AI-assisted analysis.',
+      ],
+    },
+    {
+      role: 'Co-founder & CTO',
+      org: 'OjeAmoozesh',
+      orgUrl: 'https://ojeamoozesh.ir',
+      period: 'Nov 2026 — Present',
+      bullets: [
+        'Back at the study-planning and counseling platform I co-founded in 2016, now responsible for all of its technology.',
+        'Rebuilding it from a legacy monolith into a .NET 10 Clean Architecture backend and a Next.js web app, feature by feature: student and counselor dashboards, a counselor marketplace, payments and wallet, messenger mini-apps, and an MCP server so AI assistants can work with the platform under each user\'s own permissions.',
+      ],
+    },
+    {
+      role: 'Founder & Software Architect',
+      org: 'Bazyaft',
+      period: 'Nov 2026 — Present',
+      bullets: [
+        'Founded and designed Bazyaft, a door-to-door recyclables pickup platform for households, shops, offices and factories, licensed to collection operators.',
+        'Four apps on one .NET modular monolith: customer, driver (offline-ready), field marketer and an admin panel with a live operations map, built to keep running on Iran\'s national network during internet cutoffs.',
       ],
     },
     {
@@ -88,7 +123,7 @@ export const profile = {
       bullets: [
         'Co-founded Gymivo, a fitness platform that connects athletes with coaches for workout plans, progress tracking and challenges, launching soon at gymivo.ir.',
         'Designed and own the backend: an ASP.NET Core 10 API with Clean Architecture, EF Core on PostgreSQL, JWT auth, a media pipeline and integration tests, shipped with Docker.',
-        'Work design-to-API with the product and frontend team, turning Figma flows into endpoints the Next.js app consumes.',
+        'Work design-to-API with the product and frontend team, and built frontend pieces myself, such as the 3D exercise viewer and muscle maps.',
       ],
     },
     {
@@ -97,16 +132,6 @@ export const profile = {
       period: 'Sep 2026 — Present',
       bullets: [
         'Teaching assistant for the graduate Advanced Software Engineering course, taught by Dr. Sharbaf.',
-      ],
-    },
-    {
-      role: 'Go Engineer · Identity & Access Platform',
-      org: 'Barnabus',
-      orgUrl: 'https://barnabus.ai',
-      period: '2026',
-      bullets: [
-        'Designed and built the Go identity and access platform for the Barnabus healthcare products: single sign-on, MFA and OAuth2 / OIDC flows on PostgreSQL and Redis.',
-        'Instrumented everything with OpenTelemetry and Prometheus, and delivered the admin and login front ends around it.',
       ],
     },
     {
@@ -153,6 +178,21 @@ export const profile = {
     { degree: 'B.Sc. Computer Engineering', org: 'University of Isfahan', period: '2020 — 2024' },
   ],
 
+  research: [
+    {
+      kind: 'Paper · submitted',
+      title: 'TOTEM: Temporal On-the-Fly Evidence Micro-Graphs for Computational Temporal Reasoning with Small Language Models',
+      authors: 'Ali Soleimani Dorcheh*, Ali Moeinian*, Afsaneh Fatemi, MohammadReza Khayyambashi · University of Isfahan · * equal contribution',
+      text: 'Small language models often fail when a question needs dates found in a document and then a duration computed or compared. TOTEM splits the work: the model makes one extraction call, and software builds a small evidence-linked graph, runs a fixed calendar program and verifies the run by replay. Evaluated on the TIME benchmark across fourteen small models.',
+    },
+    {
+      kind: 'M.Sc. thesis · proposal',
+      title: 'Interpretable beat- and episode-level arrhythmia detection from ECG with a patient-specific rhythm digital twin, without labels',
+      authors: 'M.Sc. Software Engineering · University of Isfahan',
+      text: 'A per-patient digital twin of the heart rhythm that flags arrhythmic beats and episodes without labelled data and explains each decision, evaluated on public PhysioNet databases. A follow-up phase studies federated training across hospital sites on an edge, fog and cloud architecture.',
+    },
+  ],
+
   projects: <Project[]>[
     {
       id: 'helpsy',
@@ -168,14 +208,45 @@ export const profile = {
     },
     {
       id: 'barnabus',
-      kicker: 'Go',
+      kicker: 'Tech Lead',
       status: 'production',
-      name: 'Barnabus IAM',
-      sub: 'Identity & access for the Barnabus healthcare platform',
+      name: 'Barnabus',
+      sub: 'Identity, platform & delivery for a healthcare product family',
       description:
-        'The Go identity provider behind the Barnabus healthcare products: single sign-on, multi-factor authentication and OAuth2 / OIDC flows, multi-tenant and fully audited, instrumented with OpenTelemetry and Prometheus.',
-      tags: ['Go', 'OAuth2 / OIDC', 'PostgreSQL', 'Redis', 'OpenTelemetry', 'Prometheus'],
+        'I lead the backend and development team. I designed and built the Go identity provider every product signs in through (single sign-on, multi-factor authentication, OAuth2 / OIDC, multi-tenant and fully audited), and I own the architecture, AWS infrastructure, CI/CD and releases across healthcare, learning and operations products.',
+      tags: ['Go', 'OAuth2 / OIDC', 'PostgreSQL', 'Redis', 'AWS EC2', 'Docker', 'OpenTelemetry', 'Prometheus'],
       link: 'https://barnabus.ai',
+    },
+    {
+      id: 'watch',
+      kicker: 'Built for Helpsy & Barnabus',
+      status: 'production',
+      name: 'Watch',
+      sub: 'Monitoring dashboards with AI-assisted analysis',
+      description:
+        'One place to see whether production is healthy: services, errors, releases, alerts, logs and traces, signed in through the company identity provider. An AI analysis step reads the signals around a problem and writes up what happened, which made our support much faster.',
+      tags: ['Go', 'React', 'Prometheus', 'Loki', 'Tempo', 'Grafana', 'OpenTelemetry', 'LLM'],
+    },
+    {
+      id: 'ojeamoozesh',
+      kicker: 'Co-founder & CTO',
+      status: 'in progress',
+      name: 'OjeAmoozesh',
+      sub: 'Study planning & counseling platform for students',
+      description:
+        'Students plan and track their study, work with counselors, take exams and find a counselor in the marketplace. I am rebuilding it from a legacy monolith into a .NET 10 backend and a Next.js web app, with messenger mini-apps, an Android shell and an MCP server for AI assistants.',
+      tags: ['.NET 10', 'Clean Architecture', 'PostgreSQL', 'Redis', 'Hangfire', 'SignalR', 'Next.js', 'MCP'],
+      link: 'https://ojeamoozesh.ir',
+    },
+    {
+      id: 'bazyaft',
+      kicker: 'Founder & Architect',
+      status: 'in progress',
+      name: 'Bazyaft',
+      sub: 'Recyclables pickup platform for homes, businesses and industry',
+      description:
+        'Customers book a pickup, drivers collect and weigh on site or at a weighbridge, field marketers sign up shops and factories, and operators plan routes, settle balances and issue per-load invoices. My own product, licensed to collection operators, with features switched on per edition. Built to keep working on Iran\'s national network during internet cutoffs.',
+      tags: ['.NET 11', 'Modular monolith', 'PostgreSQL', 'PostGIS', 'SignalR', 'Next.js', 'PWA', 'MapLibre'],
     },
     {
       id: 'gymivo',
@@ -184,7 +255,7 @@ export const profile = {
       name: 'Gymivo',
       sub: 'Fitness platform connecting athletes and coaches',
       description:
-        'Find a coach, get a workout plan, follow the exercises and see your progress, with challenges and coach chat along the way. I co-founded Gymivo and build its backend: an ASP.NET Core 10 API behind a Next.js app. Launching soon at gymivo.ir.',
+        'Find a coach, get a workout plan, follow the exercises with 3D animations and muscle maps, and see your progress, with challenges and coach chat along the way. I co-founded Gymivo and lead its backend: an ASP.NET Core 10 API behind a Next.js app. Launching soon at gymivo.ir.',
       tags: ['.NET 10', 'ASP.NET Core', 'Clean Architecture', 'EF Core', 'PostgreSQL', 'JWT', 'Docker', 'Next.js'],
       link: 'https://gymivo.ir',
     },
@@ -259,9 +330,9 @@ export const profile = {
     {
       group: 'Infra & Observability',
       items: [
-        { label: 'Docker', icon: 'docker' }, { label: 'Kubernetes', icon: 'kubernetes' }, { label: 'nginx', icon: 'nginx' }, { label: 'Linux', icon: 'linux' },
+        { label: 'Docker', icon: 'docker' }, { label: 'Kubernetes', icon: 'kubernetes' }, { label: 'AWS', short: 'AWS' }, { label: 'nginx', icon: 'nginx' }, { label: 'Linux', icon: 'linux' },
         { label: 'GitLab CI', icon: 'gitlab' }, { label: 'GitHub Actions', icon: 'githubactions' }, { label: 'Grafana', icon: 'grafana' },
-        { label: 'Prometheus', icon: 'prometheus' }, { label: 'OpenTelemetry', icon: 'opentelemetry' }, { label: 'Testcontainers', short: 'TC' },
+        { label: 'Prometheus', icon: 'prometheus' }, { label: 'Loki & Tempo', short: 'LT' }, { label: 'OpenTelemetry', icon: 'opentelemetry' }, { label: 'Testcontainers', short: 'TC' },
       ],
     },
     {

@@ -50,6 +50,13 @@
 .edu .card { padding: 18px 20px; }
 .edu b { display: block; }
 .edu small { color: var(--muted); }
+.research { margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 14px; scroll-margin-top: 90px; }
+.research .rh { grid-column: 1 / -1; margin: 0 0 2px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-family: var(--font-mono); }
+.research .rs { padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+.research .kind { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-family: var(--font-mono); }
+.research .rs b { line-height: 1.35; }
+.research .rs small { color: var(--muted); }
+.research .rs p { margin: 4px 0 0; color: var(--muted); line-height: 1.6; font-size: 14.5px; }
 
 /* ── Projects ─────────────────────────────────────────────────────── */
 .projects .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; margin-top: 48px; }

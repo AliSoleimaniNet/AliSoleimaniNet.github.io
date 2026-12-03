@@ -90,6 +90,16 @@ function experience(p: Profile) {
       <div class="edu">
         ${p.education.map((e) => `<div class="card" data-reveal><b>${esc(e.degree)}</b><small>${esc(e.org)} · ${esc(e.period)}</small></div>`).join('')}
       </div>
+      <div class="research" id="research">
+        <h3 class="rh" data-reveal>Research</h3>
+        ${p.research.map((r) => `
+          <article class="card rs" data-reveal>
+            <span class="kind">${esc(r.kind)}</span>
+            <b>${esc(r.title)}</b>
+            <small>${esc(r.authors)}</small>
+            <p>${esc(r.text)}</p>
+          </article>`).join('')}
+      </div>
     </div>
   </section>`;
 }
