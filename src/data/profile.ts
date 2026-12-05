@@ -49,7 +49,7 @@ export const profile = {
     bio: [
       'I am a backend engineer who likes the hard parts: <strong>distributed systems, identity, payments and the infrastructure that keeps them honest</strong>. At <strong>Helpsy</strong> I am tech lead and architect of a mental-health clinic platform: I designed its system architecture, lead the backend and frontend teams, run the servers and delivery pipeline, and in 2026 led its move to the rebuilt platform with zero-downtime releases and full observability.',
       'At <strong>Barnabus</strong> I joined as a Go backend engineer to build the identity and access platform behind their healthcare products, and now lead the backend and development team: architecture, AWS infrastructure, DevOps and delivery across the whole product family. For both teams I built <strong>Watch</strong>, a monitoring dashboard with AI-assisted analysis that made our support much faster.',
-      'I also build my own things. I am back at <strong>OjeAmoozesh</strong>, the study-planning platform I co-founded as a teenager, now as co-founder and CTO, rebuilding it from the ground up. I am also co-founder and CTO of <strong>Gymivo</strong>, a fitness platform launching soon, and I am building <strong>KioSell</strong>, a commerce and reservation SaaS I founded. <strong>Bazyaft</strong> is a recyclables pickup platform I designed and built as my own software: I am delivering it to a collection team now, and may offer it to other teams or open-source it later. Before all that I designed, built and still operate a self-service payment kiosk network that has processed thousands of transactions a day for years.',
+      'I also build my own things. I am back at <strong>OjeAmoozesh</strong>, the study-planning platform I co-founded as a teenager, now as co-founder and CTO, rebuilding it from the ground up. I am also co-founder and CTO of <strong>Gymivo</strong>, a fitness platform launching soon, and I am building <strong>KioSell</strong>, a commerce and reservation SaaS I founded. <strong>Bazyaft</strong> is a recyclables pickup platform I designed and built as my own software: I am delivering it to a collection team now, and may offer it to other teams or open-source it later. With a partner I am building a <strong>smart greenhouse platform</strong>, from the IoT engine to our own greenhouse. Before all that I designed, built and still operate a self-service payment kiosk network that has processed thousands of transactions a day for years.',
       'I am a graduate student in Software Engineering at the University of Isfahan, with a paper on temporal reasoning with small language models submitted and a thesis on interpretable ECG arrhythmia detection. I care a lot about clean architecture, developer tooling and documentation that engineers actually read.',
     ],
     facts: [
@@ -135,6 +135,15 @@ export const profile = {
       bullets: [
         'Designed and built Bazyaft as my own software product: a door-to-door recyclables pickup platform for households, shops, offices and factories. I am delivering it to a collection team now, and may offer it to other teams or open-source it later.',
         'Four apps on one .NET modular monolith: customer, driver (offline-ready), field marketer and an admin panel with a live operations map, built to keep running on Iran\'s national network during internet cutoffs.',
+      ],
+    },
+    {
+      role: 'Partner · Engineering, Research & Cultivation',
+      org: 'Smart Greenhouse Platform',
+      period: 'Nov 2026 — Present',
+      bullets: [
+        'Joined a smart greenhouse venture started by my partner; we now build everything together, from the device ingestion engine to the dashboards, and I also lead research and will run our own greenhouse to grow and test with.',
+        'An IoT platform where ESP32 boards report over MQTT 5 (EMQX), a gateway and worker on Redis Streams validate and store readings in TimescaleDB with acknowledged, duplicate-safe delivery, and a Next.js dashboard shows each zone live, starting with mushroom cultivation.',
       ],
     },
     {
@@ -258,6 +267,16 @@ export const profile = {
       description:
         'Customers book a pickup, drivers collect and weigh on site or at a weighbridge, field marketers sign up shops and factories, and operators plan routes, settle balances and issue per-load invoices. My own software, being delivered to a collection team, with features switched on per edition so other teams can use it later. Built to keep working on Iran\'s national network during internet cutoffs.',
       tags: ['.NET 11', 'Modular monolith', 'PostgreSQL', 'PostGIS', 'SignalR', 'Next.js', 'PWA', 'MapLibre'],
+    },
+    {
+      id: 'greenhouse',
+      kicker: 'Partner',
+      status: 'in progress',
+      name: 'Smart Greenhouse Platform',
+      sub: 'IoT monitoring for greenhouses, zone by zone',
+      description:
+        'ESP32 sensor boards publish telemetry over MQTT 5 to EMQX; a gateway and worker on Redis Streams check every packet, store it in TimescaleDB and acknowledge it, so devices clear their local buffers only after a reading is safe. Customers open their greenhouse, pick a zone and see live and historical readings, device health and reports. I build it with my partner, and we will run our own greenhouse, starting with mushrooms.',
+      tags: ['TypeScript', 'Express', 'MQTT 5', 'EMQX', 'Redis Streams', 'TimescaleDB', 'ESP32', 'Next.js'],
     },
     {
       id: 'gymivo',
